@@ -13,8 +13,8 @@ Tracking: every case has a status, so the team and management can see progress a
 
 ## Who uses it
 
-Staff:	Report new cases and follow their status
-Department manager:	Review incoming cases, assign them within their department, track progress
+Staff:	Report new cases and follow their status, 
+Department manager:	Review incoming cases, assign them within their department, track progress, 
 Admin: (confirm)	Manage users and departments
 ## Key features
 Secure sign-in and registration with Firebase Authentication
